@@ -46,7 +46,7 @@ testing = ["martinpdes-maintenance[testing]==0.2.4"]
 
 
 documentation = [
-    "MartinPdeS-docs>=0.4.0,<0.5",
+    "MartinPdeS-docs==0.6.1",
 ]
 
 dev = ["martinpdes-maintenance[quality]==0.2.4", "flake8==7.4.1"]
@@ -65,4 +65,4 @@ Documentation = "https://martinpdes.github.io/PyOptik/"
 Repository = "https://github.com/MartinPdeS/PyOptik"
 
 [dependency-groups]
-readme = ["martinpdes-maintenance @ git+https://github.com/MartinPdeS/MartinPdeS-maintenance.git@1f47c0ca92f8d6fd7440190aa16c7bea662cd26d"]
+readme = ["martinpdes-maintenance==0.2.4"]

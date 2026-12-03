@@ -16,5 +16,5 @@ repos:
     rev: v0.6.9
     hooks:
       - id: ruff
-        args: [--select, I, --fix]   # import-order rules + auto-fix
+        args: [--fix]
       - id: ruff-format               # optional (formatter)

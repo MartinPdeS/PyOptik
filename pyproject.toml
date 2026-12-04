@@ -41,15 +41,15 @@ include-package-data = true
 
 
 [project.optional-dependencies]
-release = ["martinpdes-maintenance==0.2.4"]
-testing = ["martinpdes-maintenance[testing]==0.2.4"]
+release = ["martinpdes-maintenance"]
+testing = ["martinpdes-maintenance[testing]"]
 
 
 documentation = [
-    "MartinPdeS-docs==0.6.1",
+    "MartinPdeS-docs",
 ]
 
-dev = ["martinpdes-maintenance[quality]==0.2.4", "flake8==7.4.1"]
+dev = ["martinpdes-maintenance[quality]", "flake8==7.4.1"]
 
 ui = [
     "textual >=1.0",
@@ -65,4 +65,4 @@ Documentation = "https://martinpdes.github.io/PyOptik/"
 Repository = "https://github.com/MartinPdeS/PyOptik"
 
 [dependency-groups]
-readme = ["martinpdes-maintenance==0.2.4"]
+readme = ["martinpdes-maintenance"]

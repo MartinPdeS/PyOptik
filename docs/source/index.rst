@@ -1,5 +1,10 @@
-PyOptik documentation
-=====================
+.. title:: PyOptik
+
+.. image:: ../images/logo.png
+   :alt: PyOptik — Refractive index data
+   :align: center
+   :width: 520px
+   :class: pyoptik-home-logo
 
 **PyOptik** is a unit-aware Python toolkit for optical material data,
 dispersion, Fresnel interfaces, and coherent thin-film stacks. It combines a

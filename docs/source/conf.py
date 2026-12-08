@@ -30,7 +30,7 @@ globals().update(
         gallery_sections=examples_files,
         gallery_default_thumb="../images/icon.png",
         logo_text="",
-        logo_alt_text="PyOptik — RefractiveIndex.info",
+        logo_alt_text="PyOptik — Refractive index data",
         html_css_files=["branding.css"],
     )
 )

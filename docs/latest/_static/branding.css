@@ -7,3 +7,15 @@
     max-height: 5.5rem !important;
     object-fit: contain;
 }
+
+
+.pyoptik-home-logo {
+    max-width: min(100%, calc(100vw - 3rem));
+    height: auto;
+}
+
+@media (max-width: 767px) {
+    img.pyoptik-home-logo {
+        margin-left: 0;
+    }
+}

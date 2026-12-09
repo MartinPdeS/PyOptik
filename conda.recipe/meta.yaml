@@ -48,7 +48,7 @@ test:
     - PyOptik
   requires:
     - python {{ PY_VER }}*
-    - martinpdes::martinpdes-maintenance-testing 0.2.4
+    - martinpdes::martinpdes-maintenance-testing
   commands:
     - python -m pytest
   source_files:

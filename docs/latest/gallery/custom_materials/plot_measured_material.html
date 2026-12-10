@@ -7,7 +7,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Create and export a measured material &#8212; PyOptik 3.5.18 documentation</title>
+    <title>Create and export a measured material &#8212; PyOptik 3.5.19 documentation</title>
   
   
   
@@ -46,7 +46,7 @@
   <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
 <link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
 
-    <script src="../../_static/documentation_options.js?v=b0fca194"></script>
+    <script src="../../_static/documentation_options.js?v=19bcd5f2"></script>
     <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../../_static/sg-tags.js?v=d80f6fa4"></script>
@@ -55,7 +55,7 @@
     <script>
         DOCUMENTATION_OPTIONS.theme_version = '0.25.0';
         DOCUMENTATION_OPTIONS.theme_switcher_json_url = 'https://raw.githubusercontent.com/MartinPdeS/PyOptik/documentation_page/version_switcher.json';
-        DOCUMENTATION_OPTIONS.theme_switcher_version_match = '3.5.18';
+        DOCUMENTATION_OPTIONS.theme_switcher_version_match = '3.5.19';
         DOCUMENTATION_OPTIONS.show_version_warning_banner =
             true;
         </script>
@@ -68,7 +68,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
-  <meta name="docsearch:version" content="3.5.18" />
+  <meta name="docsearch:version" content="3.5.19" />
   
     
     <script src="../../_static/searchtools.js"></script>
@@ -626,8 +626,8 @@ evaluates the interpolation, and verifies a YAML export/reload round trip.</p>
 </span></pre></div></div>
 <div class="highlight-Python notranslate"><div class="highlight"><pre><span class="n">wavelengths</span> <span class="o">=</span> <span class="n">numpy</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="mi">400</span><span class="p">,</span> <span class="mi">700</span><span class="p">,</span> <span class="mi">301</span><span class="p">)</span> <span class="o">*</span> <span class="n">ureg</span><span class="o">.</span><span class="n">nanometer</span><span class="w">
 </span><span class="n">index</span> <span class="o">=</span> <a class="sphx-glr-backref-module-PyOptik sphx-glr-backref-type-py-method reference internal" href="../../code.html#PyOptik.TabulatedMaterial.compute_refractive_index" title="PyOptik.TabulatedMaterial.compute_refractive_index"><span class="n">material</span><span class="o">.</span><span class="n">compute_refractive_index</span></a><span class="p">(</span><span class="n">wavelengths</span><span class="p">,</span> <span class="n">out_of_range</span><span class="o">=</span><span class="s2">&quot;</span><span class="s2">raise</span><span class="s2">&quot;</span><span class="p">)</span><span class="w">
-</span><span class="w">
-</span><span class="n">figure</span><span class="p">,</span> <span class="p">(</span><span class="n">axis_n</span><span class="p">,</span> <span class="n">axis_k</span><span class="p">)</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="n">sharex</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">layout</span><span class="o">=</span><span class="s2">&quot;</span><span class="s2">constrained</span><span class="s2">&quot;</span><span class="p">)</span><span class="w">
+</span></pre></div></div>
+<div class="highlight-Python notranslate"><div class="highlight"><pre><span class="n">figure</span><span class="p">,</span> <span class="p">(</span><span class="n">axis_n</span><span class="p">,</span> <span class="n">axis_k</span><span class="p">)</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="n">sharex</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">layout</span><span class="o">=</span><span class="s2">&quot;</span><span class="s2">constrained</span><span class="s2">&quot;</span><span class="p">)</span><span class="w">
 </span><span class="n">axis_n</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">wavelengths</span><span class="o">.</span><span class="n">magnitude</span><span class="p">,</span> <span class="n">index</span><span class="o">.</span><span class="n">real</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">&quot;</span><span class="s2">PCHIP interpolation</span><span class="s2">&quot;</span><span class="p">)</span><span class="w">
 </span><span class="n">axis_n</span><span class="o">.</span><span class="n">scatter</span><span class="p">(</span><span class="n">wavelength_samples</span><span class="o">.</span><span class="n">magnitude</span><span class="p">,</span> <span class="n">measured_n</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="s2">&quot;</span><span class="s2">Measurements</span><span class="s2">&quot;</span><span class="p">)</span><span class="w">
 </span><span class="n">axis_n</span><span class="o">.</span><span class="n">set</span><span class="p">(</span><span class="n">ylabel</span><span class="o">=</span><span class="s2">&quot;</span><span class="s2">Refractive index n</span><span class="s2">&quot;</span><span class="p">,</span> <span class="n">title</span><span class="o">=</span><span class="s2">&quot;</span><span class="s2">User-defined optical constants</span><span class="s2">&quot;</span><span class="p">)</span><span class="w">
@@ -639,7 +639,7 @@ evaluates the interpolation, and verifies a YAML export/reload round trip.</p>
 </span><span class="w">
 </span><span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">(</span><span class="p">)</span><span class="w">
 </span></pre></div></div>
-<img src="../../_images/sphx_glr_plot_measured_material_001.png" srcset="../../_images/sphx_glr_plot_measured_material_001.png" alt="User-defined optical constants" class = "sphx-glr-single-img"/><p class="sphx-glr-timing"><strong>Total running time of the script:</strong> (0 minutes 0.126 seconds)</p>
+<img src="../../_images/sphx_glr_plot_measured_material_001.png" srcset="../../_images/sphx_glr_plot_measured_material_001.png" alt="User-defined optical constants" class = "sphx-glr-single-img"/><p class="sphx-glr-timing"><strong>Total running time of the script:</strong> (0 minutes 0.132 seconds)</p>
 <div class="sphx-glr-footer sphx-glr-footer-example docutils container" id="sphx-glr-download-gallery-custom-materials-plot-measured-material-py">
 <div class="sphx-glr-download sphx-glr-download-jupyter docutils container">
 <p><a class="reference download internal" download="" href="../../_downloads/a07eeb1c48f5ec5a67f17334e1d95551/plot_measured_material.ipynb"><code class="xref download docutils literal notranslate"><span class="pre">Download</span> <span class="pre">Jupyter</span> <span class="pre">notebook:</span> <span class="pre">plot_measured_material.ipynb</span></code></a></p>

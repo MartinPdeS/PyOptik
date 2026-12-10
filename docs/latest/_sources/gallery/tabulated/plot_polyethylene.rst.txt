@@ -23,31 +23,7 @@ Plot the Refractive Index of Optical Material: Polyethylene
 
 This module demonstrates the usage of the PyOptik library to calculate and plot the refractive index of polyethylene over a specified range of wavelengths.
 
-.. GENERATED FROM PYTHON SOURCE LINES 10-23
-
-
-
-.. image-sg:: /gallery/tabulated/images/sphx_glr_plot_polyethylene_001.png
-   :alt: Optical constants: Smith
-   :srcset: /gallery/tabulated/images/sphx_glr_plot_polyethylene_001.png
-   :class: sphx-glr-single-img
-
-
-.. rst-class:: sphx-glr-script-out
-
- .. code-block:: none
-
-    /home/runner/work/PyOptik/PyOptik/PyOptik/material/tabulated_class.py:273: UserWarning: Wavelength range goes from 1.31 micrometer to 1.55 micrometer which is outside the allowable range of 40.0 micrometer to 200.0 micrometer µm. [Material: Smith]
-      self._check_wavelength(wavelength, out_of_range)
-    /home/runner/work/PyOptik/PyOptik/PyOptik/material/tabulated_class.py:288: MaterialValidationWarning: The material contains gain; passive data requires imag(n) >= 0. Use allow_gain=True for active materials.
-      validate_refractive_indices(index, policy=validation, allow_negative_index=allow_negative_index, allow_gain=allow_gain)
-
-
-
-
-
-
-|
+.. GENERATED FROM PYTHON SOURCE LINES 10-21
 
 .. code-block:: Python
 
@@ -62,13 +38,45 @@ This module demonstrates the usage of the PyOptik library to calculate and plot 
     # Calculate refractive index at specific wavelengths
     RI = material.compute_refractive_index(wavelength=[1310, 1550] * ureg.nanometer)
 
+
+
+
+
+.. rst-class:: sphx-glr-script-out
+
+ .. code-block:: none
+
+    /home/runner/work/PyOptik/PyOptik/PyOptik/material/tabulated_class.py:273: UserWarning: Wavelength range goes from 1.31 micrometer to 1.55 micrometer which is outside the allowable range of 40.0 micrometer to 200.0 micrometer µm. [Material: Smith]
+      self._check_wavelength(wavelength, out_of_range)
+    /home/runner/work/PyOptik/PyOptik/PyOptik/material/tabulated_class.py:288: MaterialValidationWarning: The material contains gain; passive data requires imag(n) >= 0. Use allow_gain=True for active materials.
+      validate_refractive_indices(index, policy=validation, allow_negative_index=allow_negative_index, allow_gain=allow_gain)
+
+
+
+
+.. GENERATED FROM PYTHON SOURCE LINES 22-25
+
+.. code-block:: Python
+
+
     # Display calculated refractive indices at sample wavelengths
     material.plot()
 
 
+
+.. image-sg:: /gallery/tabulated/images/sphx_glr_plot_polyethylene_001.png
+   :alt: Optical constants: Smith
+   :srcset: /gallery/tabulated/images/sphx_glr_plot_polyethylene_001.png
+   :class: sphx-glr-single-img
+
+
+
+
+
+
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.854 seconds)
+   **Total running time of the script:** (0 minutes 0.934 seconds)
 
 
 .. _sphx_glr_download_gallery_tabulated_plot_polyethylene.py:

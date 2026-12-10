@@ -127,11 +127,23 @@ Disable defaults to require an explicit source for an ambiguous family.
 
 
 
-.. GENERATED FROM PYTHON SOURCE LINES 47-61
+.. GENERATED FROM PYTHON SOURCE LINES 47-49
 
 .. code-block:: Python
 
     wavelengths = np.linspace(400, 1000, 300) * ureg.nm
+
+
+
+
+
+
+
+
+.. GENERATED FROM PYTHON SOURCE LINES 50-63
+
+.. code-block:: Python
+
     figure, axes = plt.subplots(1, 2, figsize=(10, 4), layout="constrained")
     for label, model in [("Fused silica", silica), ("SCHOTT N-BK7", bk7)]:
         axes[0].plot(wavelengths.magnitude, model.n(wavelengths, out_of_range="raise"), label=label)
@@ -160,7 +172,7 @@ Disable defaults to require an explicit source for an ambiguous family.
 
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 5.128 seconds)
+   **Total running time of the script:** (0 minutes 5.553 seconds)
 
 
 .. _sphx_glr_download_gallery_catalog_plot_material_by_name.py:

@@ -45,6 +45,8 @@ except AmbiguousMaterialError as error:
 
 # %%
 wavelengths = np.linspace(400, 1000, 300) * ureg.nm
+
+# %%
 figure, axes = plt.subplots(1, 2, figsize=(10, 4), layout="constrained")
 for label, model in [("Fused silica", silica), ("SCHOTT N-BK7", bk7)]:
     axes[0].plot(wavelengths.magnitude, model.n(wavelengths, out_of_range="raise"), label=label)

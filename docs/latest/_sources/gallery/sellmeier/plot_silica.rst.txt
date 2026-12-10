@@ -23,18 +23,7 @@ Plot the Refractive Index of Optical Material: Silica
 
 This module demonstrates the usage of the PyOptik library to calculate and plot the refractive index of the optical material Silica glass over a specified range of wavelengths.
 
-.. GENERATED FROM PYTHON SOURCE LINES 10-22
-
-
-
-.. image-sg:: /gallery/sellmeier/images/sphx_glr_plot_silica_001.png
-   :alt: Refractive index: Malitson
-   :srcset: /gallery/sellmeier/images/sphx_glr_plot_silica_001.png
-   :class: sphx-glr-single-img
-
-
-
-
+.. GENERATED FROM PYTHON SOURCE LINES 10-20
 
 .. code-block:: Python
 
@@ -48,13 +37,36 @@ This module demonstrates the usage of the PyOptik library to calculate and plot 
     # Calculate refractive index at specific wavelengths
     RI = material.compute_refractive_index(wavelength=[1310, 1550] * ureg.nanometer)
 
+
+
+
+
+
+
+
+.. GENERATED FROM PYTHON SOURCE LINES 21-24
+
+.. code-block:: Python
+
+
     # Display calculated refractive indices at sample wavelengths
     material.plot()
 
 
+
+.. image-sg:: /gallery/sellmeier/images/sphx_glr_plot_silica_001.png
+   :alt: Refractive index: Malitson
+   :srcset: /gallery/sellmeier/images/sphx_glr_plot_silica_001.png
+   :class: sphx-glr-single-img
+
+
+
+
+
+
 .. rst-class:: sphx-glr-timing
 
-   **Total running time of the script:** (0 minutes 0.810 seconds)
+   **Total running time of the script:** (0 minutes 0.872 seconds)
 
 
 .. _sphx_glr_download_gallery_sellmeier_plot_silica.py:

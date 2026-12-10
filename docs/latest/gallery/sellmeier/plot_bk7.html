@@ -7,7 +7,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Plot the Refractive Index of Optical Material: BK7 &#8212; PyOptik 3.5.18 documentation</title>
+    <title>Plot the Refractive Index of Optical Material: BK7 &#8212; PyOptik 3.5.19 documentation</title>
   
   
   
@@ -46,7 +46,7 @@
   <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
 <link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
 
-    <script src="../../_static/documentation_options.js?v=b0fca194"></script>
+    <script src="../../_static/documentation_options.js?v=19bcd5f2"></script>
     <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../../_static/sg-tags.js?v=d80f6fa4"></script>
@@ -55,7 +55,7 @@
     <script>
         DOCUMENTATION_OPTIONS.theme_version = '0.25.0';
         DOCUMENTATION_OPTIONS.theme_switcher_json_url = 'https://raw.githubusercontent.com/MartinPdeS/PyOptik/documentation_page/version_switcher.json';
-        DOCUMENTATION_OPTIONS.theme_switcher_version_match = '3.5.18';
+        DOCUMENTATION_OPTIONS.theme_switcher_version_match = '3.5.19';
         DOCUMENTATION_OPTIONS.show_version_warning_banner =
             true;
         </script>
@@ -68,7 +68,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
-  <meta name="docsearch:version" content="3.5.18" />
+  <meta name="docsearch:version" content="3.5.19" />
   
     
     <script src="../../_static/searchtools.js"></script>
@@ -594,13 +594,6 @@ to download the full example code.</p>
 <section class="sphx-glr-example-title" id="plot-the-refractive-index-of-optical-material-bk7">
 <span id="sphx-glr-gallery-sellmeier-plot-bk7-py"></span><h1>Plot the Refractive Index of Optical Material: BK7<a class="headerlink" href="#plot-the-refractive-index-of-optical-material-bk7" title="Link to this heading">#</a></h1>
 <p>This module demonstrates the usage of the PyOptik library to calculate and plot the refractive index of the optical material BK7 glass over a specified range of wavelengths.</p>
-<img src="../../_images/sphx_glr_plot_bk7_001.png" srcset="../../_images/sphx_glr_plot_bk7_001.png" alt="Refractive index: P-BK7" class = "sphx-glr-single-img"/><div class="sphx-glr-script-out highlight-none notranslate"><div class="highlight"><pre><span></span>/home/runner/work/PyOptik/PyOptik/PyOptik/material/sellmeier_class.py:184: UserWarning: Wavelength range goes from 5.0 micrometer to 5.0 micrometer which is outside the allowable range of 309.99999999999994 nanometer to 2.5 micrometer µm. [Material: P-BK7]
-  self._check_wavelength(wavelength, out_of_range)
-</pre></div>
-</div>
-<div class="line-block">
-<div class="line"><br /></div>
-</div>
 <div class="highlight-Python notranslate"><div class="highlight"><pre><span class="kn">from</span><span class="w"> </span><span class="nn">PyOptik</span><span class="w"> </span><span class="kn">import</span> <span class="n">MaterialCatalog</span><span class="w">
 </span><span class="kn">from</span><span class="w"> </span><span class="nn">TypedUnit</span><span class="w"> </span><span class="kn">import</span> <span class="n">ureg</span><span class="w">
 </span><span class="w">
@@ -610,11 +603,15 @@ to download the full example code.</p>
 </span><span class="w">
 </span><span class="c1"># Calculate refractive index at specific wavelengths</span><span class="w">
 </span><span class="n">RI</span> <span class="o">=</span> <a class="sphx-glr-backref-module-PyOptik sphx-glr-backref-type-py-method reference internal" href="../../code.html#PyOptik.SellmeierMaterial.compute_refractive_index" title="PyOptik.SellmeierMaterial.compute_refractive_index"><span class="n">material</span><span class="o">.</span><span class="n">compute_refractive_index</span></a><span class="p">(</span><span class="n">wavelength</span><span class="o">=</span><span class="p">[</span><span class="mi">5_000</span><span class="p">]</span> <span class="o">*</span> <span class="n">ureg</span><span class="o">.</span><span class="n">nanometer</span><span class="p">)</span><span class="w">
-</span><span class="w">
-</span><span class="c1"># Display calculated refractive indices at sample wavelengths</span><span class="w">
+</span></pre></div></div>
+<div class="sphx-glr-script-out highlight-none notranslate"><div class="highlight"><pre><span></span>/home/runner/work/PyOptik/PyOptik/PyOptik/material/sellmeier_class.py:184: UserWarning: Wavelength range goes from 5.0 micrometer to 5.0 micrometer which is outside the allowable range of 309.99999999999994 nanometer to 2.5 micrometer µm. [Material: P-BK7]
+  self._check_wavelength(wavelength, out_of_range)
+</pre></div>
+</div>
+<div class="highlight-Python notranslate"><div class="highlight"><pre><span class="c1"># Display calculated refractive indices at sample wavelengths</span><span class="w">
 </span><a class="sphx-glr-backref-module-PyOptik sphx-glr-backref-type-py-method reference internal" href="../../code.html#PyOptik.SellmeierMaterial.plot" title="PyOptik.SellmeierMaterial.plot"><span class="n">material</span><span class="o">.</span><span class="n">plot</span></a><span class="p">(</span><span class="p">)</span><span class="w">
 </span></pre></div></div>
-<p class="sphx-glr-timing"><strong>Total running time of the script:</strong> (0 minutes 4.543 seconds)</p>
+<img src="../../_images/sphx_glr_plot_bk7_001.png" srcset="../../_images/sphx_glr_plot_bk7_001.png" alt="Refractive index: P-BK7" class = "sphx-glr-single-img"/><p class="sphx-glr-timing"><strong>Total running time of the script:</strong> (0 minutes 4.430 seconds)</p>
 <div class="sphx-glr-footer sphx-glr-footer-example docutils container" id="sphx-glr-download-gallery-sellmeier-plot-bk7-py">
 <div class="sphx-glr-download sphx-glr-download-jupyter docutils container">
 <p><a class="reference download internal" download="" href="../../_downloads/20dc1071f38d5da37a5f9a6d6536cd61/plot_bk7.ipynb"><code class="xref download docutils literal notranslate"><span class="pre">Download</span> <span class="pre">Jupyter</span> <span class="pre">notebook:</span> <span class="pre">plot_bk7.ipynb</span></code></a></p>

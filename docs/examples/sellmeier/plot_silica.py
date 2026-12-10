@@ -17,5 +17,7 @@ material = catalog.get("main/SiO2/Malitson").load()
 # Calculate refractive index at specific wavelengths
 RI = material.compute_refractive_index(wavelength=[1310, 1550] * ureg.nanometer)
 
+# %%
+
 # Display calculated refractive indices at sample wavelengths
 material.plot()

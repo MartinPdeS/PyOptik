@@ -17,5 +17,7 @@ material = catalog.get("specs/SCHOTT-optical/P-BK7").load()
 # Calculate refractive index at specific wavelengths
 RI = material.compute_refractive_index(wavelength=[5_000] * ureg.nanometer)
 
+# %%
+
 # Display calculated refractive indices at sample wavelengths
 material.plot()

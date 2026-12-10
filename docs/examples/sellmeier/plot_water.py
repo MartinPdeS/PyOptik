@@ -18,5 +18,7 @@ material = catalog.get("main/H2O/Daimon-19.0C").load()
 # Calculate refractive index at specific wavelengths
 RI = material.compute_refractive_index(wavelength=[800, 900] * ureg.nanometer)
 
+# %%
+
 # Display calculated refractive indices at sample wavelengths
 material.plot()

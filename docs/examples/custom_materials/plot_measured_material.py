@@ -41,6 +41,7 @@ with TemporaryDirectory() as directory:
 wavelengths = numpy.linspace(400, 700, 301) * ureg.nanometer
 index = material.compute_refractive_index(wavelengths, out_of_range="raise")
 
+# %%
 figure, (axis_n, axis_k) = plt.subplots(2, 1, sharex=True, layout="constrained")
 axis_n.plot(wavelengths.magnitude, index.real, label="PCHIP interpolation")
 axis_n.scatter(wavelength_samples.magnitude, measured_n, label="Measurements")

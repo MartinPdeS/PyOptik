@@ -25,6 +25,7 @@ globals().update(
         author=author,
         repository="MartinPdeS/PyOptik",
         logo="../images/logo.png",
+        html_theme_options={"logo": {"image_dark": "../images/logo-dark.png"}},
         favicon="../images/favicon.png",
         prefer_installed_package=True,
         gallery_sections=examples_files,

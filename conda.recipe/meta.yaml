@@ -1,6 +1,6 @@
 package:
   name: pyoptik
-  version: "3.5.19"
+  version: "3.5.20"
 
 source:
   path: ..

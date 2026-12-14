@@ -1,12 +1,12 @@
 .. title:: PyOptik
 
-.. image:: ../images/logo.png
+.. image:: ../images/logo-light.svg
    :alt: PyOptik — Refractive index data
    :align: center
    :width: 520px
    :class: pyoptik-home-logo only-light
 
-.. image:: ../images/logo-dark.png
+.. image:: ../images/logo-dark.svg
    :alt: PyOptik — Refractive index data
    :align: center
    :width: 520px
